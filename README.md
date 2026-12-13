@@ -11,4 +11,14 @@ things whether be it  academics or extracurriculars.
 - Travelling
 - Religions
 
-**One of my favourite website is**: *https://duolingo.com*
+**One of my f<avourite website is**: *https://duolingo.com*
+Set-Content about.html -Encoding ascii -Value @'
+>> <!DOCTYPE html>
+>> <html>
+>> <head><title>About Me</title></head>
+>> <body>
+>>   <h1>About Me</h1>
+>>   <p>This is my first website made with Git and GitHub.</p>
+>> </body>
+>> </html>
+>> '@
