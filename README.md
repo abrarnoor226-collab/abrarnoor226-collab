@@ -22,6 +22,7 @@ Set-Content about.html -Encoding ascii -Value @'
      <h2>About Me</h2>
 >>   <p>This is my first website made with Git and GitHub.</p>
      <p>I hope you'd appreciate this website</p>
+     <p>CHECK OUT MY YOUTUBE CHANNEL: https://youtube.com/
 >> </body>
 >> </html>
 >> '@
