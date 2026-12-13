@@ -25,4 +25,8 @@ Set-Content about.html -Encoding ascii -Value @'
 >> </html>
 >> '@
 
+Set-Content favorite-foods.txt "Biryani" -Encoding ascii
+Add-Content favorite-foods.txt "Pizza"
+Add-Content README.md "`n## Contact`nEmail: you@example.com"
+
 
