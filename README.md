@@ -13,22 +13,9 @@ things whether be it  academics or extracurriculars.
 
 **One of my f<avourite website is**: *https://duolingo.com*
 
-Set-Content about.html -Encoding ascii -Value @'
->> <!DOCTYPE html>
->> <html>
->> <head><title>About Me</title></head>
->> <body>
->>   <h1>ℹ️</h1>
-     <h2>About Me</h2>
->>   <p>This is my first website made with Git and GitHub.</p>
-     <p>I hope you'd appreciate this website</p>
-     <p>CHECK OUT MY YOUTUBE CHANNEL: https://youtube.com/
->> </body>
->> </html>
->> '@
-
-Set-Content favorite-foods.txt "Biryani" -Encoding ascii
-Add-Content favorite-foods.txt "Pizza"
-Add-Content README.md "`n## Contact`nEmail: abrarnoor226@gmail.com"
-
+## About me
+- ### My favourite foods are tuna sandwich, sushi etc.
+- ### I complemeted by O Levels from Academia, Mirpur.
+- ### I complemeted by MUFY from UCBD
+- ### Now, I am currently exploring higher studies options in Tomorrow University
 
