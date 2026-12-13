@@ -20,7 +20,7 @@ Set-Content about.html -Encoding ascii -Value @'
 >> <body>
 >>   <h1>About Me</h1>
 >>   <p>This is my first website made with Git and GitHub.</p>
-  <p>I hope you'd appreciate this website</p>
+     <p>I hope you'd appreciate this website</p>
 >> </body>
 >> </html>
 >> '@
